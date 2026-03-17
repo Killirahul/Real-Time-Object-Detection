@@ -44,22 +44,23 @@ Real-Time-Object-Detection/
 ```bash
 git clone https://github.com/your-username/Real-Time-Object-Detection.git
 cd Real-Time-Object-Detection
+```
 
 2. Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+```
 
 ## ▶️ Usage
 🖼️ Image Detection
+```bash
 python object_detection.py --image path/to/image.jpg
-
+```
 🎥 Webcam Detection
+```bash
 python webcam.py
-
-📊 Model Details
-
-Uses a pre-trained object detection model (e.g., SSD, YOLO, or MobileNet-SSD)
+```
 
 ## 🔧 Requirements
 opencv-python
